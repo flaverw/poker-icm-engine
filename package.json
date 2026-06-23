@@ -1,0 +1,16 @@
+{
+  "name": "poker-icm-engine",
+  "version": "1.0.0",
+  "description": "Exact Malmuth-Harville ICM, bubble factor and shove EV for tournament poker — with a paid-places cut that turns O(n!) into a bounded polynomial.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "bench": "node bench/icm-bench.js"
+  },
+  "keywords": ["poker", "icm", "tournament", "malmuth-harville", "bubble-factor", "equity"],
+  "author": "Flavien Verwaerde",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
