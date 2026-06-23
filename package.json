@@ -11,6 +11,6 @@
   },
   "keywords": ["poker", "icm", "tournament", "malmuth-harville", "bubble-factor", "equity"],
   "author": "Flavien Verwaerde",
-  "license": "MIT",
+  "license": "UNLICENSED",
   "engines": { "node": ">=18" }
 }

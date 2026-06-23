@@ -66,4 +66,4 @@ piece; it is documented inline in `src/icm.js`.
 
 ## License
 
-MIT © Flavien Verwaerde
+© 2026 Flavien Verwaerde — All rights reserved. See LICENSE (proprietary, evaluation only).
